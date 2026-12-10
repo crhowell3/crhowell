@@ -1,0 +1,31 @@
+# Site
+title: Cameron Howell
+bio: "Senior Software Developer"
+description: "My portfolio website."
+reading_time: true
+words_per_minute: 200
+logo: ""
+tiled_bg: false
+local: en_US
+url: https://crhowell.com
+
+# Jekyll
+permalink: /:title/
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  enable_coderay: false
+mathjax: true
+sass:
+  sass_dir: _sass
+  style: compressed
+
+# Comments
+
+# Social
+email: me@crhowell.com
+github-url: crhowell3
